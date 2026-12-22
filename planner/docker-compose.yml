@@ -1,0 +1,14 @@
+services:
+  app:
+    build: ./planner
+    ports:
+      - "3000:3000"
+    volumes:
+      - course_data:/data
+    environment:
+      PORT: "3000"
+      PLANNER_DATA_DIR: /data
+    restart: unless-stopped
+
+volumes:
+  course_data:

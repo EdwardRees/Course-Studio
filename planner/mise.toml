@@ -1,0 +1,69 @@
+[tools]
+bun = "latest"
+node = "25"
+
+# ── Web / development ────────────────────────────────────────────────────────
+
+[tasks.dev]
+description = "Start the development server"
+run = "bun dev"
+dir = "{{config_root}}/planner"
+
+[tasks.build]
+description = "Build the web app for production"
+run = "bun run build"
+dir = "{{config_root}}/planner"
+
+[tasks.check]
+description = "Type-check with svelte-check"
+run = "bun run check"
+dir = "{{config_root}}/planner"
+
+[tasks.test]
+description = "Run all tests"
+run = "bun run test"
+dir = "{{config_root}}/planner"
+
+[tasks.format]
+description = "Auto-format with Prettier"
+run = "bun run format"
+dir = "{{config_root}}/planner"
+
+[tasks.lint]
+description = "Check formatting with Prettier"
+run = "bun run lint"
+dir = "{{config_root}}/planner"
+
+# ── Docker Compose (web) ─────────────────────────────────────────────────────
+
+[tasks."docker:up"]
+description = "Build image and start the web app with Docker Compose"
+run = "docker compose up --build"
+dir = "{{config_root}}"
+
+[tasks."docker:up:detach"]
+description = "Start the web app in the background"
+run = "docker compose up --build -d"
+dir = "{{config_root}}"
+
+[tasks."docker:down"]
+description = "Stop and remove Docker Compose containers"
+run = "docker compose down"
+dir = "{{config_root}}"
+
+[tasks."docker:logs"]
+description = "Tail Docker Compose logs"
+run = "docker compose logs -f"
+dir = "{{config_root}}"
+
+# ── Tauri desktop (GUI) ───────────────────────────────────────────────────────
+
+[tasks."tauri:dev"]
+description = "Start the Tauri desktop app in development mode"
+run = "bun run tauri:dev"
+dir = "{{config_root}}/planner"
+
+[tasks."tauri:build"]
+description = "Build the Tauri desktop app"
+run = "bun run tauri:build"
+dir = "{{config_root}}/planner"

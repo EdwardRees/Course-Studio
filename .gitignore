@@ -1,0 +1,9 @@
+.claude
+/planner/docs
+/planner/.claude
+/planner/.superpowers
+
+# Build artifacts
+*.bun-build
+/planner/server
+/planner/data
