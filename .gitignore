@@ -7,3 +7,5 @@
 *.bun-build
 /planner/server
 /planner/data
+
+RELEASE.md
