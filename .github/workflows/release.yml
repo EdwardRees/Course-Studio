@@ -75,6 +75,7 @@ jobs:
 
       - name: Build server sidecar binary
         working-directory: planner
+        shell: bash
         run: |
           bun build --compile --target=${{ matrix.bun-target }} server.ts \
             --outfile src-tauri/binaries/server-${{ matrix.binary-suffix }}
