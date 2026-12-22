@@ -1,6 +1,5 @@
 /**
- * Solarized Dark theme for reveal.js.
- * Author: Achim Staebler
+ * Custom theme for reveal.js (dark, based on Solarized Dark by Achim Staebler).
  */
 @import url(https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic);
 /**
@@ -360,19 +359,19 @@ section.has-light-background, section.has-light-background h1, section.has-light
   }
 }
 
-.text-usf-yellow {
+.text-accent-yellow {
   color: #f7b512;
 }
 
-.bg-usf-yellow {
+.bg-accent-yellow {
   background-color: #f7b512;
 }
 
-.text-usf-green {
+.text-accent-green {
   color: #00543C;
 }
 
-.bg-usf-green { 
+.bg-accent-green { 
   background-color: #00543C;
 }
 

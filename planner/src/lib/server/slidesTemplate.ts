@@ -13,17 +13,17 @@ export function defaultSlidesTemplate(theme: string): string {
         <link rel="stylesheet" href="/reveal/dist/theme/${theme}.css">
         <link rel="stylesheet" href="/reveal/plugin/highlight/monokai.css">
         <style>
-            .text-usf-yellow { color: #f7b512; }
+            .text-accent-yellow { color: #f7b512; }
         </style>
     </head>
     <body>
         <div class="reveal">
             <div class="slides">
                 <section>
-                    <p class="text-usf-yellow"></p>
+                    <p class="text-accent-yellow"></p>
                 </section>
                 <section>
-                    <p class="text-usf-yellow">Agenda</p>
+                    <p class="text-accent-yellow">Agenda</p>
                     <ul>
                         <li></li>
                     </ul>
