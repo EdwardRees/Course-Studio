@@ -18,7 +18,7 @@ jobs:
             args: '--target aarch64-apple-darwin'
             bun-target: bun-darwin-arm64
             binary-suffix: aarch64-apple-darwin
-          - platform: macos-13            # Intel Mac
+          - platform: macos-latest          # Intel Mac
             args: '--target x86_64-apple-darwin'
             bun-target: bun-darwin-x64
             binary-suffix: x86_64-apple-darwin
